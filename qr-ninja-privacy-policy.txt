@@ -1,0 +1,45 @@
+QR Ninja Privacy Policy
+
+Effective Date: April 22, 2026
+
+QR Ninja respects your privacy and is designed to operate without collecting or transmitting personal data.
+
+1. Data Collection
+   QR Ninja does not collect, store, or transmit any personal information to external servers.
+
+2. Local Data Storage
+   The extension stores selected text and links locally on your device using Chrome’s storage API. This data is used solely to provide the history feature within the extension.
+   No data is sent outside your browser.
+
+3. User Interaction
+   QR Ninja only accesses content on webpages when you explicitly interact with it, such as:
+
+* Selecting text
+* Using the context menu
+* Triggering the keyboard shortcut
+
+4. Permissions Usage
+   The extension uses the following permissions:
+
+* contextMenus: to allow right-click actions for generating QR codes
+* storage: to save your QR history locally
+* activeTab: to access the currently active tab when triggered
+* scripting: to interact with page content when necessary
+
+Access to websites (<all_urls>) is required to retrieve selected text from any page, but no browsing data is collected or stored externally.
+
+5. Third-Party Services
+   QR Ninja does not use any third-party analytics, tracking tools, or external services.
+
+6. Data Sharing
+   No user data is shared with any third parties.
+
+7. Security
+   All data remains on your local device and is managed by Chrome’s secure storage system.
+
+8. Changes to This Policy
+   This privacy policy may be updated in the future. Any changes will be reflected in this document.
+
+9. Contact
+   If you have any questions or concerns about this privacy policy, please contact:
+   bibeksubedi1@gmail.com
